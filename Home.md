@@ -1,1 +1,11 @@
-Welcome to the trabalho2021-1-grupo5 wiki!
+Trabalho da disciplina de Programação de Software para Web.
+
+ALUNOS:
+* Adeoye Ladele
+* Bruno Barbosa
+* Luma Chen
+* Raphael do Val
+
+
+SOFTWARE:
+Brechó Virtual
