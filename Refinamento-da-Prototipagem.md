@@ -16,7 +16,7 @@
 | Manter Vendedor | |    X |
 | Manter lista de Desejo |    X | |
 | Manter Reserva |    X |    X |
-| Notificação | | |
+| Notificação | | X |
 
 # PRIORIZAÇÃO DOS REQUISITOS
 1. Manter peças de vestuário - Motivo: foco principal do trabalho, compõe a entidade de domínio mais importante do projeto.
