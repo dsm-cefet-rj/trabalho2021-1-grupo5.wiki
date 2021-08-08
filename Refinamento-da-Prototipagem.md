@@ -24,22 +24,22 @@
 | Ler lista de Desejo |    X | |
 | Atualizar lista de Desejo |    X | |
 | Excluir lista de Desejo |    X | |
-| Criar Reserva |    X |    X |
+| Criar Reserva |    X |    |
 | Ler Reserva |    X |    X |
 | Atualizar Reserva |    X |    X |
 | Excluir Reserva |    X |    X |
 | Notificação | | X |
 
 # PRIORIZAÇÃO DOS REQUISITOS
-1. Criar peças de vestuário 
-2. Criar Vendedor 
+1. Criar Vendedor 
+2. Criar peças de vestuário 
 3. Ler peças de vestuário 
 4. Criar Reserva 
 5. Ler Reserva 
 6. Atualizar Reserva 
 7. Excluir Reserva 
-8. Ler Vendedor 
-9. Notificação
+8. Notificação
+9. Ler Vendedor 
 10. Atualizar peças de vestuário 
 11. Excluir peças de vestuário 
 12. Atualizar Vendedor 
