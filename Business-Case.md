@@ -16,7 +16,7 @@ Essa página tem como objetivo estruturar a viabilidade técnica e econômica do
 
 Levando em consideração o aumento constante da nossa receita em relação à despesa, estima-se que o tempo de retorno seja de 11 meses.
 
-# índice Benefício-Custo
+# Índice Benefício-Custo
 
 
 # Benefícios
