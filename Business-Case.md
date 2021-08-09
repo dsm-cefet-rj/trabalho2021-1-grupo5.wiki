@@ -19,3 +19,15 @@ Levando em consideração o aumento constante da nossa receita em relação à d
 # índice Benefício-Custo
 
 
+# Benefícios
+
+- Facilita o acesso a venda de roupas usadas.
+- Diminui o acumulo de roupas que estão esquecidas ou que não estão sendo mais usadas.
+- Ideia inovadora no mercado.
+
+# Riscos
+
+- Surgimento de novos aplicativos com a mesma proposta.
+- O lucro depende do AdSense e do pacote de produtos.
+
+
