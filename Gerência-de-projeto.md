@@ -1,3 +1,6 @@
+# introdução
+Essa página tem como objetivo estruturar a viabilidade técnica e econômica do projeto.
+
 # Valor Presente Líquido (VPL)
 
 | Período |  Receita  | VP Receita (r = 10%) | Despesa | VP Despesa (r = 10%) |
