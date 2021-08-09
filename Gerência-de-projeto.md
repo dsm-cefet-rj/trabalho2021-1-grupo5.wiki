@@ -11,8 +11,8 @@
 
 # Período de Retorno
 
-* Levando em consideração o aumento constante da nossa receita em relação à despesa, estima-se que o tempo de retorno seja de 11 meses.
+Levando em consideração o aumento constante da nossa receita em relação à despesa, estima-se que o tempo de retorno seja de 11 meses.
 
 # índice Benefício-Custo
 
-* 
+
