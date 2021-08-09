@@ -26,7 +26,7 @@ Essa página tem como objetivo estruturar a viabilidade técnica e econômica do
 
 # Período de Retorno
 
-Levando em consideração o aumento constante da nossa receita em relação à despesa, estima-se que o tempo de retorno seja de 11 meses.
+Levando em consideração o aumento constante da nossa receita em relação à despesa, estima-se que o tempo de retorno seja em 11 meses.
 
 # Índice Benefício-Custo
 
