@@ -1,5 +1,3 @@
-# Valor Presente
-
 # Valor Presente Líquido (VPL)
 
 | Período |  Receita  | VP Receita (r = 10%) | Despesa | VP Despesa (r = 10%) |
@@ -10,3 +8,6 @@
 | Total | | 273 | | 101 |
 
 - VPL = 273 - 101 = 172
+
+# Período de Retorno
+
