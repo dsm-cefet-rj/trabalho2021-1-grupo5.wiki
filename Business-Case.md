@@ -15,41 +15,16 @@ Essa página tem como objetivo estruturar a viabilidade técnica e econômica do
 
 # Valor Presente Líquido (VPL)
 
-| Período |  Receita  | VP Receita (r = 4,25%) | Despesa | VP Despesa (r = 4,25%) |
-| ------------------------------------- | --------|----------|-----------------|---------|
-| 0 | 0 | 0 | 10248 | 10248 |
-| 1 | 5240| 5026 | 10248 | 9830 |
-| 2 | 6812 | 6534 | 10248 | 9429 |
-| 3 | 6812 | 6534 | 10248 | 9429 |
-| 4 | 6812 | 6534 | 10248 | 9429 |
-| 5 | 6812 | 6534 | 10248 | 9429 |
-| 6 | 6812 | 6534 | 10248 | 9429 |
-| 7 | 6812 | 6534 | 10248 | 9429 |
-| 8 | 6812 | 6534 | 10248 | 9429 |
-| 9 | 6812 | 6534 | 10248 | 9429 |
-| 10 | 6812 | 6534 | 10248 | 9429 |
-| 11 | 6812 | 6534 | 10248 | 9429 |
-| 12 | 6812 | 6534 | 10248 | 9429 |
-| 13 | 6812 | 6534 | 10248 | 9429 |
-| 14 | 6812 | 6534 | 10248 | 9429 |
-| 15 | 6812 | 6534 | 10248 | 9429 |
-| 16 | 6812 | 6534 | 10248 | 9429 |
-| 17 | 6812 | 6534 | 10248 | 9429 |
-| 18 | 6812 | 6534 | 10248 | 9429 |
-| 19 | 6812 | 6534 | 10248 | 9429 |
-| 20 | 6812 | 6534 | 10248 | 9429 |
-| 21 | 6812 | 6534 | 10248 | 9429 |
-| 22 | 6812 | 6534 | 10248 | 9429 |
-| 23 | 6812 | 6534 | 10248 | 9429 |
-| 24 | 6812 | 6534 | 10248 | 9429 |
-| Total | 12052 | 288 | | 97 |
+Tabela do cálculo do VPI [aqui](https://docs.google.com/spreadsheets/d/1acQISI56RulMiSQZyL_I-WqFPTGcz5Bl-9PKrVVoAwU/edit#gid=0).
 
-- VPL = 288 - 97 = 191
+- VPL = R$ 48.084,00 - R$ 9.197,00 = R$ 38.887,00
 
 # Período de Retorno
 
-Levando em consideração o aumento constante da nossa receita em relação à despesa, estima-se que o tempo de retorno seja em 11 meses.
+- Retorno = 9 meses.
 
 # Índice Benefício-Custo
+
+- IBC = 5.23
 
 
