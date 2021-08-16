@@ -21,7 +21,7 @@ Tabela do cálculo do VPI [aqui](https://docs.google.com/spreadsheets/d/1acQISI5
 
 # Período de Retorno
 
-- Retorno = 14 meses.
+- Retorno = 20 meses.
 
 # Índice Benefício-Custo
 
