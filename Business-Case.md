@@ -17,14 +17,14 @@ Essa página tem como objetivo estruturar a viabilidade técnica e econômica do
 
 Tabela do cálculo do VPI [aqui](https://docs.google.com/spreadsheets/d/1acQISI56RulMiSQZyL_I-WqFPTGcz5Bl-9PKrVVoAwU/edit#gid=0).
 
-- VPL = R$ 73.386,88 - R$ 55.785,85 = R$ 17.601,03
+- VPL = R$ 159.226,64 - R$ 67.258,22 = R$ 94.957,58
 
 # Período de Retorno
 
-- Retorno = 24 meses.
+- Retorno = 14 meses.
 
 # Índice Benefício-Custo
 
-- IBC = 1.88
+- IBC = 5,75
 
 
