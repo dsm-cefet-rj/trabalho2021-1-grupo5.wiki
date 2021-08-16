@@ -25,6 +25,6 @@ Tabela do cálculo do VPI [aqui](https://docs.google.com/spreadsheets/d/1acQISI5
 
 # Índice Benefício-Custo
 
-- IBC = 5,75
+- IBC = 3,12
 
 
