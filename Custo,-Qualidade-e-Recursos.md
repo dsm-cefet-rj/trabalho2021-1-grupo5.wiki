@@ -3,7 +3,7 @@
 
 
 | Atividade |  Andrey Alves (Gestor de projeto)  | Lucas Farolfi (Gestor de projeto) | Felipe Junior (Gestor de projeto) | Luiz Miguel (Gestor de projeto) | Luma Chen (Gestor de projeto) | Raphael do Val (Gestor de projeto) |  Adeoye Sunday (Gestor de projeto) |
-| ------------------------------------- | --------|----------|-----------------|---------|---------|---------|---------|
+| --------- | --------|----------|-----------------|---------|---------|---------|---------|
 | Manter peças de vestuário |  | | | |
 | Manter Vendedor | | | | |
 | Manter lista de Desejo | | |   | |
