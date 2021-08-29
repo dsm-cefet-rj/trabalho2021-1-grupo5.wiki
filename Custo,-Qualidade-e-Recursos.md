@@ -2,7 +2,7 @@
 
 
 
-| Atividade |  Andrey  | Lucas | Felipe | Luiz |
+| Atividade |  Andrey ()  | Lucas () | Felipe () | Luiz () |
 | ------------------------------------- | --------|----------|-----------------|---------|
 | Manter peças de vestuário | CRUD | | | |
 | Manter Vendedor | | CRUD | | |
