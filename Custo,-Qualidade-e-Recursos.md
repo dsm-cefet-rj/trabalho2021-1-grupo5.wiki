@@ -2,7 +2,7 @@
 
 
 
-| Atividade |  Andrey ()  | Lucas () | Felipe () | Luiz () |
+| Atividade |  Andrey (Gestor de projeto)  | Lucas (Gestor de projeto) | Felipe (Gestor de projeto) | Luiz (Gestor de projeto) |
 | ------------------------------------- | --------|----------|-----------------|---------|
 | Manter peças de vestuário | CRUD | | | |
 | Manter Vendedor | | CRUD | | |
