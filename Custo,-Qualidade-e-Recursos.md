@@ -1,7 +1,7 @@
 # Recursos
 ## Recursos Humanos
-* 
-* 
+* Gestão do projeto - 4 membros
+* Desenvolvimento - 3 membros
 ## Recursos Físicos
 * Internet
 * Computadores
