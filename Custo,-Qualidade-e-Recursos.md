@@ -1,6 +1,6 @@
 ## Matriz de Responsabilidade
 
-| Atividade |  Peças  | Vendedor | Lista de Desejo | Reserva |
+| Atividade |  Pessoas  |
 | ------------------------------------- | --------|----------|-----------------|---------|
 | Atividade |  Peças  | Vendedor | Lista de Desejo | Reserva |
 | ------------------------------------- | --------|----------|-----------------|---------|
