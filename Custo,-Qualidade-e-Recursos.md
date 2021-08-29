@@ -1,4 +1,7 @@
 # Qualidade
+## Análise de desempenho
+## Testes do produto
+## Feedback do usuário
 
 # Recursos
 ## Recursos Humanos
