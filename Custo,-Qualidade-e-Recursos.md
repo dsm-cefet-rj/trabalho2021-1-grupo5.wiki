@@ -1,5 +1,6 @@
 ## Matriz de Responsabilidade
-| RACI |  Pessoas  |
+
+| Atividade |  Peças  | Vendedor | Lista de Desejo | Reserva |
 | ------------------------------------- | --------|----------|-----------------|---------|
 | Atividade |  Peças  | Vendedor | Lista de Desejo | Reserva |
 | ------------------------------------- | --------|----------|-----------------|---------|
