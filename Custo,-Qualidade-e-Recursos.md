@@ -1,3 +1,5 @@
+# Qualidade
+
 # Recursos
 ## Recursos Humanos
 * Gestão do projeto - 4 membros
