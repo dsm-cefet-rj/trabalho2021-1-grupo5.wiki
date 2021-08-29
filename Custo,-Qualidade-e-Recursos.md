@@ -1,6 +1,5 @@
 ## Matriz de Responsabilidade
 
-| Atividade |  Pessoas  |
 | Atividade |  Andrey  | Lucas | Felipe | Luiz |
 | ------------------------------------- | --------|----------|-----------------|---------|
 | Manter peças de vestuário | CRUD | | | |
