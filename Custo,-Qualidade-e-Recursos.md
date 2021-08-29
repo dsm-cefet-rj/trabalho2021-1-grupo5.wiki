@@ -1,6 +1,7 @@
 ## Matriz de Responsabilidade
 
 | Atividade |  Pessoas  |
+| ----------| ----------|
 | Atividade |  Peças  | Vendedor | Lista de Desejo | Reserva |
 | ------------------------------------- | --------|----------|-----------------|---------|
 | Manter peças de vestuário | CRUD | | | |
