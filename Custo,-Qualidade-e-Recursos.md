@@ -4,11 +4,11 @@
 
 | Atividade |  Andrey (Gestor de projeto)  | Lucas (Gestor de projeto) | Felipe (Gestor de projeto) | Luiz (Gestor de projeto) |
 | ------------------------------------- | --------|----------|-----------------|---------|
-| Manter peças de vestuário | CRUD | | | |
-| Manter Vendedor | | CRUD | | |
-| Manter lista de Desejo | | |   CRUD | |
-| Manter Reserva | | | | CRUD |
-| Notificação | | | | C |
+| Manter peças de vestuário |  | | | |
+| Manter Vendedor | | | | |
+| Manter lista de Desejo | | |   | |
+| Manter Reserva | | | |  |
+| Notificação | | | |  |
 
 ##  Estrutura Analítica dos Recursos (EAR)
 
