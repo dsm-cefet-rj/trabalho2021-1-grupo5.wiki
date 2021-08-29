@@ -8,8 +8,8 @@
 * Energia elétrica
 * Espaço físico
 ## Ferramentas
-* Git
-* Github
-* Teams
-* ProjectLibre
-* Excel
+* Versionamento do código - Git
+* Repositório online - Github
+* Comunicação - Teams
+* Planejamento e cronograma do projeto - ProjectLibre
+* Desenvolvimento do plano financeiro - Excel
