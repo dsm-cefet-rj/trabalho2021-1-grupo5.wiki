@@ -1,5 +1,9 @@
 # Recursos
-## 
+## Recursos Humanos
+* 
+* 
+## Recursos Físicos
+## Ferramentas
 
 
 ## Matriz de Responsabilidade
