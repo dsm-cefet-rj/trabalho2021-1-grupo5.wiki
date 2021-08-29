@@ -8,3 +8,8 @@
 * Energia elétrica
 * Espaço físico
 ## Ferramentas
+* Git
+* Github
+* Teams
+* ProjectLibre
+* Excel
