@@ -1,3 +1,8 @@
+# Orçamento do projeto
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/Orcamento_projeto.png)
+
+Acesse a planilha completa clicando [aqui](https://docs.google.com/spreadsheets/d/1MKR-x1GKQdbsN52wG0oxW2J7G7zGyLHkGNQCDbrlIDk/edit?usp=sharing).
+
 # Qualidade
 ## Análise de desempenho
 Periodicamente, os desenvolvedores deverão divulgar como está caminhando o desenvolvimento do projeto e se as funções principais estão sendo satisfeitas e funcionais, além dos erros que ocorrem e o que ainda está por vir dentro das etapas de desenvolvimento do sistema. Com isso, pode-se ter um panorama do projeto como um todo de maneira resumida e de fácil entendimento.
