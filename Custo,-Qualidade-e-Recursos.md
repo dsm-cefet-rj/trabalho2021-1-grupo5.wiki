@@ -10,19 +10,3 @@ Periodicamente, os desenvolvedores deverão divulgar como está caminhando o des
 Em busca da otimização do sistema, será executada uma fase de testes do produto onde serão buscados bugs e erros que podem prejudicar o resultado final do projeto. Além disso, revisar códigos e deixá-los mais limpos para possíveis mudanças, implementações ou até manutenção.
 ## Feedback do usuário
 Como a aplicação se trata de algo utilizado diretamente pelo público, um fator importante será a avaliação dos mesmos acerca da aplicação web. A atenção aos feedbacks dos usuários, sugestões e reclamações é de suma importância pois pode nos auxiliar quando o assunto for aprimoramento do sistema e possibilidades. Além disso, solucionar problemas que posteriormente possam surgir.
-
-# Recursos
-## Recursos Humanos
-* Gestão do projeto - 4 membros
-* Desenvolvimento do projeto - 3 membros
-## Recursos Físicos
-* Internet
-* Computadores
-* Energia elétrica
-* Espaço físico
-## Ferramentas
-* Versionamento do código - Git
-* Repositório online - Github
-* Comunicação - Teams
-* Planejamento e cronograma do projeto - ProjectLibre
-* Desenvolvimento do plano financeiro - Excel
