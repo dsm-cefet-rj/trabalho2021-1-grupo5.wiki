@@ -1,1 +1,1 @@
-a
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/Plano%20de%20comunica%C3%A7%C3%A3o.JPG)
