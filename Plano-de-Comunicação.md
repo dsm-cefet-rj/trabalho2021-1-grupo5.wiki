@@ -1,1 +1,1 @@
-![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/Comunica%C3%A7%C3%A3o.JPG)
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/Comunica%C3%A7%C3%A3o%20-%20Plano.JPG)
