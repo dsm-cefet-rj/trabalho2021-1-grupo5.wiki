@@ -1,1 +1,1 @@
-Link para planilha do Status Report: https://docs.google.com/spreadsheets/d/1Yi3R0uREt92pCN45iQSELS7T52jNWvgZ4K9DbpwKgK4
+![](https://cdn.discordapp.com/attachments/867104968036843540/889567249692766298/status_report_1.png)
