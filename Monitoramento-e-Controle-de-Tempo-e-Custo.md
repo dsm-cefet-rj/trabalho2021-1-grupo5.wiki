@@ -1,1 +1,1 @@
-*Status Report a ser incluido*
+![](https://cdn.discordapp.com/attachments/786971517963206686/892103771046424626/unknown.png)
