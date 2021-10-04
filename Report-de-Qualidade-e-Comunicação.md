@@ -1,6 +1,10 @@
-## STATUS REPORT
+## STATUS REPORT - Monitoramento
 
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/tabela%20de%20status%20report.JPG)
+
+## STATUS REPORT - Cálculo de índices
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/tabela%20de%20status%20de%20calculo.JPG)
 
 
 ## REPORT DE QUALIDADE
