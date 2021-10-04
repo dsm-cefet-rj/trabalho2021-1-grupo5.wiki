@@ -1,4 +1,5 @@
-
+## REPORT DE QUALIDADE
+* Durante a fase de prototipagem das telas não houveram problemas tanto quanto na maior parte dos processos até o dia 08/09/2021 (React, Redux e React Entity Adapter/Estilização do UI). Tal como não houveram atrasos ou problemas como a implementação do mesmo.
 ## REPORT DE COMUNICAÇÃO
 
 DATA: 25/09/2021
