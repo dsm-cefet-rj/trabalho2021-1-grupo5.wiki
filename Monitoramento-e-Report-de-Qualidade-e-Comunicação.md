@@ -10,7 +10,7 @@
 ## REPORT DE QUALIDADE
 * Durante a fase de prototipagem das telas não houveram problemas tanto quanto na maior parte dos processos até o dia 08/09/2021 (React, Redux e React Entity Adapter/Estilização do UI). Tal como não houveram atrasos ou problemas como a implementação do mesmo.
 
-* Na fase do backend, foram desenvolvidas as operações com NodeJS/Express e MongoDB sucedidamente, assim como a autenticação das rotas do sistemas. Até o momento não há atrasos e problemas/defeitos no sistema proposto incialmente. No mais, a parte de desenvolvimento total do sistema de login e registro está em andamento.
+* Na fase do backend, foram desenvolvidas as operações com NodeJS/Express e MongoDB sucedidamente. Na parte de autenticação ainda não foi executada a integração com o frontend. Fora esse fato, até o momento, não há atrasos e problemas/defeitos no sistema proposto incialmente. No mais, a parte de desenvolvimento total do sistema de login e registro está em andamento.
 
 ## REPORT DE COMUNICAÇÃO
 
