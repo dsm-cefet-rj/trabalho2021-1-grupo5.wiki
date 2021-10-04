@@ -1,6 +1,5 @@
 
 ## REPORT DE COMUNICAÇÃO
-***
 
 DATA: 25/09/2021
 
