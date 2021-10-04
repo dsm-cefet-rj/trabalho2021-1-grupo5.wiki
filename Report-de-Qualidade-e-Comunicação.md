@@ -13,6 +13,5 @@ de registro de usuário, das rotas dos produtos, login e logout,
 e finalizaram a autenticação, via Teams.
 * Foi realizado o report de qualidade e comunicação pela equipe de gestão do projeto, via Teams;
 
-
-
+Todo tipo de comunicação realizado pela equipe de desenvolvimento e também pela equipe de gestão foi bem sucedido. O canal principal foi o Microsoft Teams, e para a troca de detalhes, foi usado o Whatsapp.
 
