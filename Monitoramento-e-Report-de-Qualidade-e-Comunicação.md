@@ -16,7 +16,7 @@
 
 ## REPORT DE COMUNICAÇÃO
 
-DATA DA SEMANA: 25/09/2021
+DATA DA SEMANA: 27/09/2021
 
 Canal: Microsoft Teams e Whatsapp
 
