@@ -11,20 +11,18 @@
 
 
 ## Processo de negócio principal
- O vendedor cadastra suas peças de roupa ou produtos à venda, com preço, descrição e fotos. O comprador registra suas intenções de compra na lista de desejos para acompanhar a disponibilidade e preço dos produtos. O comprador também pode efetuar uma reserva de algum item, indisponibilizando-o por até 3 dias, onde o vendedor recebe uma notificação de reserva do sistema para tratar da venda e retirada do item com o comprador.
+ O vendedor cadastra suas peças de roupa ou produtos à venda, com preço, descrição e fotos. O comprador pode efetuar uma reserva de algum item, indisponibilizando-o temporariamente, onde o vendedor verifica suas reservas no sistema para tratar da venda e retirada do item com o comprador.
 
  O Negócio tem como geração de receita a exibição de anúncios AdSense no site e a venda de pacotes fechados para a publicação dos produtos anunciados pelos vendedores.
 
 ## Entidades de domínio
 * Peças de vestuário/produtos
 * Vendedor 
-* Lista de desejo
 * Reserva
 
 ## Casos de uso 
 * Manutenção de peças/produtos (4 casos de uso - CRUD - Create, Read, Delete e Update)
 * Manutenção de vendedor (4 casos de uso - CRUD - Create, Read, Delete e Update)
-* Manutenção da lista de desejo (4 casos de uso - CRUD - Create, Read, Delete e Update)
 * Manutenção da reserva (4 casos de uso - CRUD - Create, Read, Delete e Update)
-* Notificação da reserva (1 caso de Uso)
-  Total: (17 casos de Uso)
+
+  Total: (12 casos de Uso)
