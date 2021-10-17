@@ -12,24 +12,21 @@
 
 * Na fase do backend, foram desenvolvidas as operações com NodeJS/Express e MongoDB sucedidamente. Na parte de autenticação ainda não foi executada a integração com o frontend. Fora esse fato, até o momento, não há atrasos e problemas/defeitos no sistema proposto incialmente. No mais, a parte de desenvolvimento total do sistema de login e registro está em andamento.
 
-#### O sistema foi testado não foi possível identificar problemas/defeitos - TESTE REALIZADO NA DATA: 30/09/2021
+#### O sistema foi testado não foi possível identificar problemas/defeitos - TESTE REALIZADO NA DATA:
 
 ## REPORT DE COMUNICAÇÃO
 
-DATA DA SEMANA: 27/09/2021
+DATA DA SEMANA: 13/10/2021
 
-Canal: Microsoft Teams e Whatsapp
+Canal: Microsoft Teams
 
 Participantes: Desenvolvedores e Equipe de Gestão
 
 ### Assuntos tratados:
-* Foram realizados agendamentos de reuniões, tanto pela equipe de desenvolvimento, quanto pela equipe de gestão.
-* O grupo de desenvolvimento informou o controle de horas e separação
-de atividades entre os membros para realizar o status report, via Whatsapp.
-* O grupo de desenvolvimento se juntou para realizar a autenticação
-de registro de usuário, das rotas dos produtos, login e logout,
-e finalizaram a autenticação, via Teams.
-* Foi realizado o report de qualidade e comunicação pela equipe de gestão do projeto, via Teams;
+* O grupo de desenvolvimento informou o controle de horas, separação, e outras informações importantes para auxiliar na gerência do projeto, via Teams.
+* O grupo de desenvolvimento se juntou para realizar a tarefa da semana, que envolvia o desenvolvimento da autenticação de usuários e a utilização
+do token. Via Teams.
+* Foi realizado o monitoramento de riscos, partes interessadas, comunicação e qualidade do projeto pela equipe de gestão do projeto, via Teams;
 
-Todo tipo de comunicação realizado pela equipe de desenvolvimento e também pela equipe de gestão foi bem sucedido. O canal principal foi o Microsoft Teams, e para a troca de detalhes, foi usado o Whatsapp.
+Todo tipo de comunicação realizado pela equipe de desenvolvimento e também pela equipe de gestão foi bem sucedido. O canal principal foi o Microsoft Teams.
 
