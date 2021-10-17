@@ -31,4 +31,5 @@ do token. Via Teams.
 Todo tipo de comunicação realizado pela equipe de desenvolvimento e também pela equipe de gestão foi bem sucedido. O canal principal foi o Microsoft Teams.
 
 Link do registro de todas as atividades de comunicação: 
+
 https://teams.microsoft.com/_?culture=pt-br&country=BR&lm=deeplink&lmsrc=NeutralHomePageWeb&cmpid=WebSignIn#/school/conversations/Geral?threadId=19:ZzeHDNEOF6VccBEiSlQ13r9TwikPGAV1J6xOeWaXedM1@thread.tacv2&ctx=channel
