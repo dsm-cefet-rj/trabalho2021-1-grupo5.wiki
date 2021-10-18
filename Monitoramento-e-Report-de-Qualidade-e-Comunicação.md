@@ -12,8 +12,6 @@
 
 * Na fase do backend, foram desenvolvidas as operações com NodeJS/Express e MongoDB sucedidamente. Na parte de autenticação ainda não foi executada a integração com o frontend. Fora esse fato, até o momento, não há atrasos e problemas/defeitos no sistema proposto incialmente. No mais, a parte de desenvolvimento total do sistema de login e registro está em andamento.
 
-#### O sistema foi testado não foi possível identificar problemas/defeitos - TESTE REALIZADO NA DATA:
-
 ## REPORT DE COMUNICAÇÃO
 
 DATA DA SEMANA: 13/10/2021
