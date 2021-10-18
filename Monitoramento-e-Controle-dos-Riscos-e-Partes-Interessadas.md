@@ -1,6 +1,6 @@
 Status Report - 13/10
 
-![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/status%20report%2016-10.JPG)
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/tabela%20de%20status%20report.JPG)
 
 
 # Monitoramento dos Riscos
