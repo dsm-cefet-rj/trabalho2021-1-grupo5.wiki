@@ -7,4 +7,4 @@ Status Report - 13/10
 ![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/Riscos.JPG)
 
 # Matriz de Engajamento
-![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo5/blob/gerencia-de-projetos/Partes%20interessadas.JPG)
+![](https://cdn.discordapp.com/attachments/786971517963206686/902263633403338782/unknown.png)
